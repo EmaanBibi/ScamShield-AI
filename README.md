@@ -1,5 +1,6 @@
 # ScamShield AI
 **Live demo:** https://scamshield-ai.emaanbibi.workers.dev
+
 A scam risk analyzer for suspicious SMS messages, emails, social media DMs, and URLs. Paste content, get an instant risk score (0–100), the warning signs that were detected, an explanation, and recommended next steps. Every analysis is saved locally so you can search and review it later.
 
 ## Features
